@@ -1,0 +1,19 @@
+[
+  { "label": "HOME", "link": "/","id":1 },
+  { "label": "ABOUT", "link": "/about","id":2 },
+  { "label": "PROGRAMS", "link": "/programs","id":3 },
+  { "label": "EVENTS", "link": "/events" ,"id":4},
+  {
+    "label": "PAGES",
+    "link": "/pages",
+    "id":5,
+    "submenu": [
+      { "label": "Subpage 1", "link": "/pages/subpage1" },
+      { "label": "Subpage 2", "link": "/pages/subpage2" },
+      { "label": "Subpage 3", "link": "/pages/subpage3" },
+      { "label": "Subpage 4", "link": "/pages/subpage4" }
+    ]
+  },
+  { "label": "BLOG", "link": "/blog","id":6 },
+  { "label": "CONTACT", "link": "/contact","id":7 }
+]
